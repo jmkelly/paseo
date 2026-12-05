@@ -3256,6 +3256,8 @@ export const es: TranslationResources = {
         newTab: "Nueva pestaña",
         closeCurrentTab: "Cerrar pestaña actual",
         jumpToWorkspace: "Saltar al espacio de trabajo",
+        switchRecentWorkspace: "Cambiar de espacio de trabajo reciente",
+        switchRecentWorkspaceReverse: "Cambiar de espacio de trabajo reciente (inverso)",
         jumpToTab: "Saltar a la pestaña",
         previousWorkspace: "Espacio de trabajo anterior",
         nextWorkspace: "Siguiente espacio de trabajo",
@@ -3875,6 +3877,18 @@ export const es: TranslationResources = {
         saving: "Guardando...",
         cancel: "Cancelar",
       },
+    },
+  },
+  workspaceSwitcher: {
+    title: "Espacios de trabajo recientes",
+    empty: "No hay espacios de trabajo recientes",
+    hints: {
+      cycleKey: "Tab",
+      cycle: "alternar",
+      jump: "ir",
+      releaseKey: "Soltar {{modifier}}",
+      switch: "cambiar",
+      cancel: "cancelar",
     },
   },
 };

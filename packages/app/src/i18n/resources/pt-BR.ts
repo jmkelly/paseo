@@ -3236,6 +3236,8 @@ export const ptBR: TranslationResources = {
         newTab: "Nova aba",
         closeCurrentTab: "Fechar aba atual",
         jumpToWorkspace: "Ir para workspace",
+        switchRecentWorkspace: "Alternar workspace recente",
+        switchRecentWorkspaceReverse: "Alternar workspace recente (reverso)",
         jumpToTab: "Ir para aba",
         previousWorkspace: "Workspace anterior",
         nextWorkspace: "Próximo workspace",
@@ -3855,6 +3857,18 @@ export const ptBR: TranslationResources = {
         saving: "Salvando...",
         cancel: "Cancelar",
       },
+    },
+  },
+  workspaceSwitcher: {
+    title: "Workspaces recentes",
+    empty: "Nenhum workspace recente",
+    hints: {
+      cycleKey: "Tab",
+      cycle: "alternar",
+      jump: "ir",
+      releaseKey: "Soltar {{modifier}}",
+      switch: "abrir",
+      cancel: "cancelar",
     },
   },
 };
