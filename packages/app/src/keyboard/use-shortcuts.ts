@@ -244,11 +244,6 @@ export function useKeyboardShortcuts({
   const beforeResolve = useStableEvent((input: KeyboardSourceInput) => {
     const event = input.event;
     const key = event.key ?? "";
-    if (key === "Escape" && cancelWorkspaceSwitcherIfPending()) {
-      event.preventDefault();
-      event.stopPropagation();
-      return false;
-    }
     if (key === "Escape" && pathname.startsWith("/settings") && !isMobile && hasActiveOverlay()) {
       return false;
     }
@@ -281,6 +276,14 @@ export function useKeyboardShortcuts({
 
   const handleKeyDown = useStableEvent((input: KeyboardSourceInput) => {
     heldModifiers.handleKeyDown(input.event);
+    if (
+      (input.event.key === "Escape" || input.event.code === "Escape") &&
+      cancelWorkspaceSwitcherIfPending()
+    ) {
+      input.event.preventDefault();
+      input.event.stopPropagation();
+      return true;
+    }
     return pipeline.keyDown(input);
   });
 
